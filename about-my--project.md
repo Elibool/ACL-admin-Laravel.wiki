@@ -11,7 +11,7 @@
 再上家公司是家游戏开发公司，后台主要是为游戏数据服务，使用的是 [Flat UI](http://designmodo.github.io/Flat-UI/) 和 Bootstrap
 两者的结合体，单纯就数据展示和简单的 from 表单配置来说确实美观够用，但如果拿来做电商类后台（多业务操作型）可就够呛，光这为了简洁的 padding 就得浪费页面多少的空间；
 
-选择 [gentelella](https://github.com/puikinsh/gentelella) 就是看重它遵循的是 Bootstap,且又不会为了页面美观而过度浪费页面空间，
+选择 [gentelella](https://github.com/puikinsh/gentelella) 就是看重它遵循的是 Bootstap 布局,且不会为了页面美观而过度浪费页面空间，
 
 ### 4.后台页面为何是 page tabs 方式，有没有想过其他方式？
 有，html 局部 Loading 方式，这种比较出彩是的 [tower](https://tower.im) 的任务 page html 切换效果，
