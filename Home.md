@@ -17,6 +17,8 @@
 
 ![后台Demo](https://github.com/Elibool/ACL-management-with-Laravel-Bootstrap/blob/master/public/images/yi_admin2.png)
 
+![Admin demo](https://github.com/Elibool/ACL-management-with-Laravel-Bootstrap/blob/master/public/images/yi_admin3.png)
+
 
 ### 4.后台页面为何是 page tabs 方式，有没有想过其他方式？
 有，html 局部 Loading 方式，这种比较出彩是的 [tower](https://tower.im) 的任务 page html 切换效果，
