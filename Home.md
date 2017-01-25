@@ -15,7 +15,7 @@
 
 选择 [gentelella](https://github.com/puikinsh/gentelella) 就是看重它遵循的是 Bootstap 布局,且不会为了页面美观而过度浪费页面空间，
 
-![后台Demo](http://cdn.kaytrip.com/mobile/affiliate/style/images/yiadmin/yi_admin4.png)
+![后台Demo](https://github.com/Elibool/ACL-management-with-Laravel-Bootstrap/blob/master/public/images/yi_admin2.png)
 
 
 ### 4.后台页面为何是 page tabs 方式，有没有想过其他方式？
