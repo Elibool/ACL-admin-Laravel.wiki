@@ -15,6 +15,9 @@
 
 选择 [gentelella](https://github.com/puikinsh/gentelella) 就是看重它遵循的是 Bootstap 布局,且不会为了页面美观而过度浪费页面空间，
 
+![后台Demo](http://cdn.kaytrip.com/mobile/affiliate/style/images/yiadmin/yi_admin4.png)
+
+
 ### 4.后台页面为何是 page tabs 方式，有没有想过其他方式？
 有，html 局部 Loading 方式，这种比较出彩是的 [tower](https://tower.im) 的任务 page html 切换效果，
 上家游戏公司的后台页面载入也是这种局部 Loading `<div>...</div>` 块的方式，相比较传统的  `<a href="">` 页面跳转，优点是没有讨厌的 html 等待渲染时的白屏；且因为只需载入部分 `<div >....</div>` 块就可实现一个页面的操作，网络开销小，速度块，并且可将 `div` 块载入在 `modal` 中展示，操作便利；
