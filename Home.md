@@ -10,8 +10,8 @@
 ### 3.为何选用 [gentelella](https://github.com/puikinsh/gentelella) 这个 Bootstrap admin template ?
 现公司后台使用的模板框架是上古时代的 [destroydrop](http://www.destroydrop.com/javascripts/tree/) 和 jquery Ui 两者的结合体，虽有出彩的地方，但 html div 布局和 js 过于飘逸，实在有点落伍于时代；
 
-再上家公司是家游戏开发公司，后台主要是为游戏数据服务，使用的是 [Flat UI](http://designmodo.github.io/Flat-UI/) 和 Bootstrap
-两者的结合体，单纯就数据展示和简单的 from 表单配置来说确实美观够用，但如果拿来做电商类后台（多业务操作型）可就够呛，光这为了简洁的 padding 就得浪费页面多少的空间；
+再家游戏开发公司的经历，后台主要是为游戏数据服务，使用的是 [Flat UI](http://designmodo.github.io/Flat-UI/) 和 Bootstrap
+两者的结合体，单纯就数据展示和简单的游戏业务表单配置来说确实美观大气，但如果拿来做多操作型业务后台可就够呛，光这为了简洁的 padding 就得浪费页面多少的空间；
 
 选择 [gentelella](https://github.com/puikinsh/gentelella) 就是看重它遵循的是 Bootstap 布局,且不会为了页面美观而过度浪费页面空间，
 
