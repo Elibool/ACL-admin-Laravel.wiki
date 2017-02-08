@@ -2,15 +2,15 @@
 
 
 ### 1.为什么要写这个项目 ？ 
-写这个项目，主要是为了通过这个项目来加深对 Laravel 框架的了解
+写这个项目主要是 Laravel 手册关于用户授权部分过于模糊，通过这个项目来加深对 Laravel 框架 Gate 部分的理解
 
 ### 2.对 Laravel 的感想 ？ 
-非常不错的一个现代 PHP 框架，框架的核心是软件开发的思路，猜想框架作者以前是 C 或 java 的软件开发者
+非常不错的一个现代 PHP 框架，框架的核心是完全是软件开发的套路，猜想框架作者以前是 C 或 java 的软件开发者
 
 ### 3.为何选用 [gentelella](https://github.com/puikinsh/gentelella) 这个 Bootstrap admin template ?
 现公司后台使用的模板框架是上古时代的 [destroydrop](http://www.destroydrop.com/javascripts/tree/) 和 jquery Ui 两者的结合体，虽有出彩的地方，但 html div 布局和 js 过于飘逸，实在有点落伍于时代；
 
-再家游戏开发公司的经历，后台主要是为游戏数据服务，使用的是 [Flat UI](http://designmodo.github.io/Flat-UI/) 和 Bootstrap
+再加游戏公司的经历，其后台主要是为游戏数据服务，使用的是 [Flat UI](http://designmodo.github.io/Flat-UI/) 和 Bootstrap
 两者的结合体，单纯就数据展示和简单的游戏业务表单配置来说确实美观大气，但如果拿来做多操作型业务后台可就够呛，光这为了简洁的 padding 就得浪费页面多少的空间；
 
 选择 [gentelella](https://github.com/puikinsh/gentelella) 就是看重它遵循的是 Bootstap 布局,且不会为了页面美观而过度浪费页面空间，
